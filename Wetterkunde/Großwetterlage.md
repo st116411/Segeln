@@ -128,8 +128,8 @@ Als Segler muss man nicht jeden Wert auf anhieb verstehen, da viel Stationen in 
 
 Der Wipfel zeigt immer in Richtung des Windes und ein Strich sind 5 kn bzw ein langer Strich sind 10 kn.
 
-Umrechnung BFT zu kn: (Bft * 5) - 5  = kn
-Umrechnung kn zu Bft: (kn + 5) / 5 = Bft
+- Umrechnung BFT zu kn: (Bft * 5) - 5  = kn
+- Umrechnung kn zu Bft: (kn + 5) / 5 = Bft
 
 ![alt text](image-12.png)
 
