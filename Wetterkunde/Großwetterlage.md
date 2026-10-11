@@ -54,74 +54,83 @@ Je nach Temperaturunterschied der beteiligten Kaltluftmassen unterscheidet man z
 Das Wetter vereint Merkmale beider Fronten: Zunächst zieht Aufgleitbewölkung mit anhaltendem Niederschlag auf, danach können schauerartige Niederschläge folgen. Der Wind ist in der Regel im Vorfeld stark und böig, lässt aber mit fortschreitender Okklusion nach, weil sich die Druckgegensätze abbauen. Nach dem Durchzug folgt meist Rückseitenwetter, das oft noch von einzelnen Schauern geprägt ist, sodass sich das Wetter nicht sofort vollständig beruhigt.
 
 ## Hochdruckgebiet
+Hochdruckgebiete (Antizyklone) sind das Gegenstück zu den Tiefs und bestimmen häufig beständiges, ruhiges Wetter. In der Meteorologie werden sie nach ihrer Entstehungsart in thermische und dynamische Hochs eingeordnet. Bei beiden sinkt die Luft ab und strömt in Bodennähe auseinander. Die Energiebilanz unterscheidet sich jedoch deutlich: Thermische Hochs entstehen durch Auskühlung, bei der kalte, dichte Luft absinkt, wobei potenzielle Energie in kinetische umgesetzt wird, allerdings nur schwach. Dynamische Hochs dagegen sinken warm ab. Sie wandeln kinetische Energie in potenzielle um und brauchen deshalb einen äußeren Antrieb durch die großräumige Zirkulation. Darüber hinaus unterscheidet man zwischen ortsfesten Hochs, die über längere Zeit an einem Ort verharren, und wandernden Hochs, die sich mit der Höhenströmung verlagern. Anders als Tiefs besitzen Hochs im Kern keine Wetterfronten: Die Luft strömt in Bodennähe auseinander, dadurch werden Temperaturgegensätze abgebaut und Fronten aufgelöst. Infolge der Corioliskraft rotieren großräumige Hochs auf der Nordhalbkugel im Uhrzeigersinn, auf der Südhalbkugel gegen den Uhrzeigersinn.
 
+![alt text](image-9.png)
 
+### Thermische Hochdruckgebiete (Kältehochs)
+Kältehochs entstehen durch starke Auskühlung des Bodens, vor allem im Winter über schneebedeckten Landmassen, wenn die Ausstrahlung die Einstrahlung übersteigt. Die bodennahe Luft kühlt ab und wird dichter. Die kalte Luftsäule schrumpft, dadurch sinken die Druckflächen in der Höhe ab, und dort strömt Luft von den Seiten zu. Die zusätzliche Luftmasse lässt den Bodendruck steigen, während in der Höhe tiefer Druck herrscht. Kältehochs sind deshalb flach und reichen nur bis in die unteren Luftschichten. Bekannte Beispiele sind das Sibirienhoch und das Kanadische Kältehoch. Solange die Abkühlung anhält, bleiben sie meist ortsfest. Am Boden bildet sich eine Strahlungsinversion. Das Wetter ist oft klar und eisig, bei ausreichender Feuchte aber auch neblig oder von Hochnebel geprägt. Erreicht die Kaltluft Mitteleuropa, strömt sie meist mit Ostwind heran.
 
-### 
+### Dynamische Hochdruckgebiete (warm und hochreichend)
+Dynamische Hochs entstehen nicht durch Auskühlung am Boden, sondern durch großräumiges Absinken der Luft, das die Strömung in der Höhe erzwingt: Konvergiert die Höhenströmung, etwa hinter einem Höhentrog, muss die Luft wegen der Massenerhaltung absinken, da nach oben die stabile Stratosphäre wie ein Deckel wirkt. Der Bodendruck steigt, weil in der Höhe mehr Luft zuströmt, als unten abfließt. Beim Absinken erwärmt sich die Luft durch Kompression und trocknet aus, Wolken lösen sich auf. Anders als Kältehochs reichen dynamische Hochs bis in die obere Troposphäre.
 
+Die absinkende Luft erreicht den Boden meist nicht, sondern endet in etwa 1 bis 2 km Höhe über der kühleren Bodenluft. Dort nimmt die Temperatur mit der Höhe zu: Es entsteht eine Absinkinversion. Die Schichtung ist stabil, es gibt kaum vertikale Durchmischung, Quellwolken können nicht wachsen, und Dunst sammelt sich darunter, im Herbst und Winter oft als Hochnebel. Im Kern des Hochs ist der Wind schwach (Flaute möglich), am Rand, besonders neben einem Tief, kann er wegen der dicht liegenden Isobaren kräftig sein.
 
-1. Thermische Hochdruckgebiete (Kälte-Hochs)
-
-Diese entstehen rein durch extreme Abkühlung am Boden.
-• Wie sie entstehen: Kalte Luft zieht sich zusammen, hat eine viel höhere Dichte und wird extrem schwer. Sie drückt mit großer Masse auf den Erdboden. Das ist die rein thermische Komponente.
-• Wo du sie findest: Das berühmteste Beispiel ist das Sibirien-Hoch im Winter oder das Kanada-Hoch. Wenn im Winter wochenlang die Sonne fehlt, kühlt der Boden massiv aus. Die Luft sinkt ab und "liegt" schwer auf dem Kontinent.
-• Eigenschaft: Sie sind relativ flach (reichen nicht sehr hoch in die Atmosphäre) und meist stationär. Sie bringen uns im Winter oft die eisige, aber sternenklare Luft aus dem Osten.
-
-2. Dynamische Hochdruckgebiete (Wandernde & stationäre Höhen-Hochs)
-
-Genau wie die dynamischen Tiefs werden diese Hochs vom Jetstream in der Höhe gesteuert – nur physikalisch genau spiegelverkehrt.
-• Wie sie entstehen: Wenn der Jetstream in der Höhe Kurven schlägt (Mäander) oder abgebremst wird, stauen sich die Luftmassen in der oberen Atmosphäre (wie ein Stau auf der Autobahn). Da die Luft in der Höhe nicht nach oben entweichen kann, wird sie nach unten zum Erdboden gepresst. Beim Absinken erwärmt sich die Luft (Kompression), Wolken lösen sich auf. Am Boden steigt der Luftdruck massiv an.
-• Wo du sie findest: Das Azorenhoch (Teil des subtropischen Hochdruckgürtels) ist das bekannteste dynamische Hoch für uns. Manchmal spaltet sich von diesem Gürtel ein Hoch ab und wandert als "Zwischenhoch" zwischen zwei dynamischen Tiefs über Mitteleuropa hinweg.
-• Das "Omegahoch": Wenn so ein dynamisches Hoch sehr groß wird, kann es tagelang oder wochenlang wie ein massiver Block an Ort und Stelle verharren (stationär werden) und alle Tiefs um Mitteleuropa herumleiten. Das bringt uns dann die langen, stabilen Sommer-Hitzewellen.
-
+Man unterscheidet mehrere Formen. Das Azorenhoch ist Teil des subtropischen Hochdruckgürtels, der durch Absinken am Rand der Hadley-Zelle entsteht (siehe Kapitel „Globales Wetter“). Es ist im Jahresmittel quasi ortsfest und verlagert sich saisonal, im Sommer nordwärts. Zwischenhochs oder Hochdruckkeile ziehen dagegen zwischen zwei Tiefs über Mitteleuropa hinweg, oft als Ableger des Azorenhochs. Stagnieren die Wellen im Jetstream (Blockierung), kann ein dynamisches Hoch tage- bis wochenlang an Ort und Stelle verharren und die Tiefs umlenken. Wegen der Form der Höhenströmung spricht man von einer Omega-Lage. Im Sommer bringt sie anhaltende Hitze und Trockenheit, im Winter Kälte oder Inversionswetter mit Hochnebel.
 
 ## Wetterkarten
+Im Folgenden werden die Wetterkarten des DWD erklärt. Die Hoch- und Tiefdruckgebiete sind sind über H und T markiert. (In Englischen, A und C). Die Isobaren sind in einem Abstand von 5hPa dargestellt und stellen eine Art Topographie des Luftdrucks auf. An den Isobaren selbst ist der Gradietn des Luftdrucks null. Die roten Linien sind Warmfronten, die blauen Kaltfronten und violet sind die Okklusionsfronten.
+
+![alt text](image-8.png)
+
+Um die Zuggeschwindigkeit von Hochs, Tiefs und Fronten aus einer DWD-Bodenwetterkarte abzulesen, nutzt man am besten den Abstand der Isobaren sowie die Drucktendenzen (Zahlenwerte) auf der Karte. Auf einer statischen Wetterkarte gibt es zwei Hauptindikatoren für die Verlagerungsgeschwindigkeit, der Isobarenabstand und die Art der Front. Liegen die Isobaren nahe beieinander herrscht ein starkes Druckgefälle. Dies bedeuted viel Wind und eine hohe Zuggeschwindigkeit des gesamten Systems samt seinen Fronten. Ein solches dynamisches Tief zieht oft mit 30 bis 50 Knoten (oder mehr) von West nach Ost. Sind die Isobaren weit auseinander, bewegt sich das System nur sehr langsam oder wird stationär. Kaltfronten bewegen sich im Schnitt deutlich schneller als Warmfronten (oft mit der 1,5- bis 2-fachen Geschwindigkeit).
+
+Auf der Karte selbst sind die Messstationen geografisch abgebildet und geben Informationen zum Druckverlauf, Windrichtung und Windstärke/Geschwindigkeit und den Bewölkung an. 
+
+### Stationsmodell
+
+       [Temperatur]  TT       PPP  [Luftdruck (codiert)]
+                       \     /
+       [Sichtweite]  VV   O   pp   [Drucktendenz / -verlauf]
+                       /     \
+         [Taupunkt]  TdTd     RR   [Niederschlag]
+                     ----     ----
+                    (TwTw)   (PWHW) <- Nur bei Seestationen
+
+#### Linke Seite (Atmosphäre & Zustand)
+
+- TT (Lufttemperatur): Aktuelle Temperatur in Grad Celsius (°C).
+- TdTd (Taupunkt): Temperatur, auf die Luft abkühlen muss, damit Nebel/Tau entsteht (in °C). Je näher am TT-Wert, desto feuchter ist die Luft.
+- VV (Sichtweite): Optionale Zahl ganz links außen; gibt die Sichtweite (oft verschlüsselt in Kennziffern oder direkt in km) an.
+- Wettersymbol: Befindet sich direkt links neben dem Kreis (z. B. Punkte für Regen, Sterne für Schnee).
+
+#### Zentrum & Wind
+
+- O (Stationskreis): Zeigt den Bedeckungsgrad des Himmels in Achteln (0/8 = wolkenlos, 8/8 = komplett bedeckt).
+- Windpfeil: Der Strich zeigt die Windrichtung (woher der Wind kommt). Die Federn am Ende zeigen die Windgeschwindigkeit in Knoten (kn):
+
+#### Rechte Seite (Luftdruck & Dynamik)
+
+- PPP (Luftdruck): Auf Meereshöhe reduzierter Luftdruck in Hektopascal (hPa), dreistellig verkürzt (Zehner, Einer, Zehntel):
+	- Startet mit 0 bis 4: Eine 10 davorsetzen (z. B. 125 = 1012,5 hPa)
+	- Startet mit 5 bis 9: Eine 9 davorsetzen (z. B. 890 = 989,0 hPa)
+- pp (Drucktendenz): Änderung des Luftdrucks in den letzten 3 Stunden in Zehntel-hPa (z. B. +15 = +1,5 hPa), oft mit einer kleinen Trendlinie (steigend, fallend).
+- RR (Niederschlagsmenge): Niederschlag der letzten 6 oder 12 Stunden in \(l/m²\) bzw. mm.
+
+Befindet sich die Station auf dem Wasser, wird das Modell nach unten erweitert:
+- TwTw (Wassertemperatur): Steht meist direkt unter dem Taupunkt (in °C).
+- PWHW (Seegang / Wellen): Steht unten rechts. Gibt die Periode (in Sekunden) und die signifikante Höhe der Wellen (oft in halben Metern codiert) an.
 
 
-Wie kann ich ein Karte des DWD besser interpretieren? Die Bewölkung und den Druckverlauf, Hoch und Tiefs bekomme und die Fronten und wie der Wind weht... das bekomme ich hin,. Mir fællt es aber schwer aus der karte abzulesen, wie schnell die HOch und Tiefs sich bewegen und ihre Fronten......Neben Druckverlauf und Bewœlung sind noch ein haufen Zahlen mit denen ich nicht viel anfangen kann
+Als Segler muss man nicht jeden Wert auf anhieb verstehen, da viel Stationen in Codes senden. Die relvanten Werte sind der Windpfeil, Drucktendenz pp, Lufttemperatur TT, Taupunkt TdTd und Seegang und Wassertemperatur. Auch wichitg, nicht jede Station liefer die alle diese Werte.
 
-Um die Zuggeschwindigkeit von Hochs, Tiefs und Fronten aus einer DWD-Bodenwetterkarte abzulesen, nutzt man am besten den Abstand der Isobaren sowie die Drucktendenzen (Zahlenwerte) auf der Karte. Da du die Grundlagen bereits beherrschst, konzentrieren wir uns direkt auf die Bewegung und die mysteriösen Zahlen.
-
-1. Wie schnell bewegen sich Hochs, Tiefs und Fronten?
-
-Auf einer statischen Wetterkarte gibt es zwei Hauptindikatoren für die Verlagerungsgeschwindigkeit:
-• Der Isobaren-Abstand (Der "Antrieb"):
-	• Liegen die Isobaren (Linien gleichen Luftdrucks) sehr eng beieinander, herrscht ein starker Druckgradient. Das bedeutet: Viel Wind und eine hohe Zuggeschwindigkeit des gesamten Systems samt seinen Fronten. Ein solches dynamisches Tief zieht oft mit 30 bis 50 Knoten (oder mehr) von West nach Ost.
-	• Sind die Isobaren weit auseinander, bewegt sich das System nur sehr langsam oder wird stationär.
-• Die Art der Front:
-	• Kaltfronten bewegen sich im Schnitt deutlich schneller als Warmfronten (oft mit der 1,5- bis 2-fachen Geschwindigkeit). Wenn du siehst, dass eine Kaltfront dicht hinter einer Warmfront läuft, kannst du davon ausgehen, dass sie diese bald einholt (was dann zur Okklusion führt).
-
-2. Was bedeuten die "vielen Zahlen"?
-
-Die Zahlen, die über die Karte verstreut sind, lassen sich in drei Kategorien unterteilen:
-
-A. Die Kern-Luftdruckwerte (Zentralwerte)
-
-Direkt bei den Buchstaben H und T steht immer eine Zahl (z. B. 1025 oder 985). Das ist der gemessene Luftdruck im exakten Zentrum des Hochs oder Tiefs in Hektopascal (hPa).
-• Für die Dynamik gilt: Sinkt dieser Wert bei einem Tief auf der Folgekarte (z. B. von 995 auf 985 hPa), vertieft sich das Tief. Es wird stärker, gefährlicher und zieht oft schneller. Steigt der Wert, füllt es sich auf und schwächt sich ab.
-
-B. Die Isotachen / Verlagerungspfeile (Bewegungsmarker)
-
-Auf professionellen DWD-Karten (insbesondere den Analysen und Vorhersagen für die Schifffahrt) findest du oft kleine Pfeile direkt an den Fronten oder Tiefkernen, die mit Zahlen versehen sind (z. B. ein Pfeil am Tiefkern mit der Zahl 25 oder NE 30).
-• Die Bedeutung: Das ist die direkte Verlagerungsgeschwindigkeit und -richtung! NE 30 bedeutet beispielsweise: Das System bewegt sich nach Nordosten (North-East) mit einer Geschwindigkeit von 30 Knoten.
-
-C. Der "Station Model"-Plot (Die Zahlen-Cluster)
-
-An bestimmten Messstationen (oft als kleine Kreise dargestellt) siehst du ein standardisiertes Cluster aus Zahlen und Symbolen. Für dich als Segler sind dabei zwei Zahlenwerte für die Bewegung entscheidend:
-1. Oben rechts (Der Luftdruck): Eine dreistellige Zahl (z. B. 125 oder 982). Das ist der auf Meereshöhe reduzierte Luftdruck gekürzt. 125 steht für 1012,5 hPa, 982 steht für 998,2 hPa (man ergänzt vorne eine 9 oder 10, je nachdem, was näher an 1000 liegt).
-2. Unten rechts (Die Drucktendenz) – Extrem wichtig für dich!
-Hier steht eine Zahl wie +15 oder -24 (manchmal mit einem kleinen Haken/Linienverlauf dahinter). Das ist die Druckänderung der letzten 3 Stunden (in Zehntel hPa).
-	• -24 bedeutet: Der Luftdruck ist in den letzten 3 Stunden um 2,4 hPa gefallen.
-	• Deine Ableitung für die Geschwindigkeit: Je höher dieser Wert (egal ob Plus oder Minus), desto schneller nähert sich ein Druckgebilde oder desto rasanter verändert es sich. Fällt der Druck schlagartig (mehr als 1 hPa pro Stunde), rauscht eine Kaltfront oder ein Tiefkern mit hoher Geschwindigkeit auf deine Position zu.
-
-Profi-Tipp für den Cockpit-Alltag:
-
-Um ein echtes Gefühl für das Tempo zu bekommen, reicht eine Karte nie aus. Vergleiche immer die Analyse-Karte (Ist-Zustand) mit der 24-Stunden-Vorhersagekarte. Nimm den Abstand zwischen der Front und deiner Position auf der ersten Karte und schaue, wo sie 24 Stunden später eingezeichnet ist. So siehst du sofort das "Nutztempo" des Systems für deinen Törn.
-Möchtest du, dass wir uns ein konkretes Beispiel eines Station-Plots (Zahlenclusters) ansehen, damit du beim nächsten Blick auf die Karte sofort weißt, wo Temperatur, Wind und Drucktendenz stehen? Oder interessiert dich, wie du die Geschwindigkeit einer Kaltfront allein durch die Beobachtung der Wolken am Horizont schätzen kannst?
-
+![alt text](image-14.png)
 
 ### Bewölkung
 
+![alt text](image-10.png)
+
 ### Druckverlauf
 
-Geschwindigkeit von Hoch und Tief ? von Karten ablesen??
+![alt text](image-11.png)
+
+### Wind
+
+Der Wipfel zeigt immer in Richtung des Windes und ein Strich sind 5 kn bzw ein langer Strich sind 10 kn.
+
+Umrechnung BFT zu kn: (Bft * 5) - 5  = kn
+Umrechnung kn zu Bft: (kn + 5) / 5 = Bft
+
+![alt text](image-12.png)
+
+![alt text](image-13.png)
